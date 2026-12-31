@@ -21,8 +21,18 @@
     nav a:hover{color:var(--gold)}
     .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:10px;padding:12px 19px;font-weight:800;cursor:pointer}
     .nav-cta,.btn-gold{background:var(--gold);color:var(--navy)}
-    .hero{background:linear-gradient(115deg,#091a2eeb,#104f83df),url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1800') center/cover;color:#fff;padding:82px 0 76px}
-    .hero-content{max-width:720px}
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:#07182b;color:#fff;padding:82px 0 76px;min-height:520px;display:flex;align-items:center}
+    .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#061629f2 0%,#08223bd9 48%,#08223b72 100%)}
+    .hero-slides{position:absolute;inset:0;z-index:-3;overflow:hidden}
+    .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.06);animation:carShow 18s infinite}
+    .hero-slide:nth-child(1){background-image:url('https://images.unsplash.com/photo-1503376780353-7e669276c?auto=format&fit=crop&w=1900&q=85');animation-delay:0s}
+    .hero-slide:nth-child(2){background-image:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1900&q=85');animation-delay:6s}
+    .hero-slide:nth-child(3){background-image:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1900&q=85');animation-delay:12s}
+    @keyframes carShow{0%{opacity:0;transform:scale(1.06)}7%{opacity:1}28%{opacity:1}36%{opacity:0;transform:scale(1)}100%{opacity:0}}
+    .hero-content{max-width:720px;position:relative;z-index:1;animation:heroEnter .8s ease both}
+    @keyframes heroEnter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    .hero-car-label{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:8px 13px;border:1px solid #ffffff55;border-radius:30px;background:#07182b80;color:#fff;font-size:12px;backdrop-filter:blur(8px)}
+    .hero-car-label:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
     .eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff35;padding:5px 12px;border-radius:30px;color:#ffdc94;font-size:13px;margin-bottom:12px}
     h1{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:0 0 14px}
     .hero p{font-size:18px;color:#e1ebf5;max-width:650px;margin:0 0 25px}
@@ -66,7 +76,7 @@
     footer strong{color:var(--gold);font-size:20px}
     footer p{margin:4px 0;color:#c5d1df;font-size:13px}
     .whatsapp-float{position:fixed;left:18px;bottom:18px;z-index:20;background:var(--green);color:#fff;text-decoration:none;padding:12px 17px;border-radius:30px;font-weight:800;box-shadow:0 8px 22px #0003}
-    @media(max-width:760px){.nav{padding:12px 0;flex-wrap:wrap}.brand{font-size:18px}nav{order:3;width:100%;justify-content:center;gap:16px}.nav-cta{padding:9px 12px;font-size:13px}.hero{padding:62px 0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.how-grid{grid-template-columns:1fr}.part-card img{height:130px}}
+    @media(max-width:760px){.nav{padding:12px 0;flex-wrap:wrap}.brand{font-size:18px}nav{order:3;width:100%;justify-content:center;gap:16px}.nav-cta{padding:9px 12px;font-size:13px}.hero{padding:62px 0;min-height:500px}.hero:before{background:linear-gradient(90deg,#061629ed,#08223bc9)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.how-grid{grid-template-columns:1fr}.part-card img{height:130px}}
     @media(max-width:480px){nav{gap:11px}nav a{font-size:12px}.grid{gap:10px}.brand-card{padding:15px 8px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.request-card{padding:18px}.hero p{font-size:16px}}
   </style>
 </head>
@@ -85,6 +95,7 @@
 </header>
 
 <section class="hero">
+  <div class="hero-slides" aria-hidden="true"><div class="hero-slide"></div><div class="hero-slide"></div><div class="hero-slide"></div></div>
   <div class="wrap hero-content">
     <span class="eyebrow">متخصصون بقطع السيارات الصينية في سوريا</span>
     <h1>قطعتك الصينية…<br>منساعدك تلاقيها</h1>
@@ -94,6 +105,7 @@
       <a class="btn btn-outline" href="https://wa.me/963934585082">تواصل عبر واتساب</a>
     </div>
     <div class="trust-row"><span>الطلب حسب الحاجة</span><span>تأكيد السعر قبل الشراء</span><span>متابعة عبر واتساب</span></div>
+    <div class="hero-car-label">BYD · CHERY · GEELY · MG · HAVAL · CHANGAN</div>
   </div>
 </section>
 
