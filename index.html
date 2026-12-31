@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Parts Syria</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#f3f5f8;color:#172334}
+header{background:#10243b;color:white;padding:25px 6%}
+header h2{margin:0;color:#f5bd50}
+.hero{padding:55px 6%;background:linear-gradient(135deg,#10243b,#1769aa);color:white}
+.hero h1{font-size:32px}
+button,.btn{background:#f5bd50;color:#172334;border:0;padding:13px 20px;border-radius:8px;font-weight:bold;text-decoration:none;cursor:pointer}
+main{max-width:950px;margin:auto;padding:25px 5%}
+h2{color:#1769aa}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 8px #0001}
+input,textarea,select{width:100%;padding:13px;margin:7px 0;border:1px solid #ccd5df;border-radius:8px;font:inherit}
+footer{text-align:center;background:#10243b;color:white;padding:25px}
+@media(max-width:500px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h2>China Parts Syria</h2>
+قطع الصين سوريا
+</header>
+
+<section class="hero">
+<h1>كل قطع سيارتك الصينية بمكان واحد</h1>
+<p>اطلب قطع غيار سيارتك بسهولة وسنتابع طلبك عبر واتساب</p>
+<a class="btn" href="#request">اطلب قطعتك الآن</a>
+</section>
+
+<main>
+<h2>أقسام قطع الغيار</h2>
+<div class="grid">
+<div class="card">🚗 قطع المحرك</div>
+<div class="card">💡 الكهرباء والحساسات</div>
+<div class="card">🔧 الفرامل والتعليق</div>
+<div class="card">🚘 الهيكل والواجهات</div>
+<div class="card">🪑 القطع الداخلية</div>
+<div class="card">⚙️ الزيوت والفلاتر</div>
+</div>
+
+<h2 id="request">اطلب قطعة غيار</h2>
+<form onsubmit="sendOrder(event)">
+<input id="name" placeholder="اسمك" required>
+<input id="car" placeholder="ماركة السيارة" required>
+<input id="model" placeholder="موديل السيارة" required>
+<input id="year" placeholder="سنة الصنع">
+<input id="part" placeholder="اسم القطعة المطلوبة" required>
+<textarea id="details" placeholder="تفاصيل إضافية"></textarea>
+<button type="submit">إرسال الطلب عبر واتساب</button>
+</form>
+</main>
+
+<footer>
+China Parts Syria<br>
+للطلب والاستفسار: 0934585082
+</footer>
+
+<script>
+function sendOrder(e){
+e.preventDefault();
+let msg="طلب قطعة غيار جديد"+
+"\nالاسم: "+name.value+
+"\nالسيارة: "+car.value+
+"\nالموديل: "+model.value+
+"\nالسنة: "+year.value+
+"\nالقطعة: "+part.value+
+"\nالتفاصيل: "+details.value;
+window.open("https://wa.me/963934585082?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
