@@ -105,11 +105,21 @@ footer{background:#10243b;color:white;text-align:center;padding:25px;margin-top:
 واتساب الطلبات: 0934585082
 </footer>
 
+
 <script>
 document.getElementById("orderForm").addEventListener("submit",function(e){
 e.preventDefault();
+
 const v=id=>document.getElementById(id).value.trim();
+
+const orderNumber="CPS-"+Date.now().toString().slice(-8);
+
+const orderDate=new Date().toLocaleString("ar-SY");
+
 const msg=`طلب قطعة غيار جديد - China Parts Syria
+
+رقم الطلب: ${orderNumber}
+تاريخ الطلب: ${orderDate}
 
 الاسم: ${v("customer")}
 هاتف العميل: ${v("phone")}
@@ -120,10 +130,17 @@ const msg=`طلب قطعة غيار جديد - China Parts Syria
 رقم القطعة: ${v("number")}
 تفاصيل إضافية: ${v("details")}
 
-يرجى تأكيد السعر والتوفر.`;
-window.open("https://wa.me/963934585082?text="+encodeURIComponent(msg),"_blank");
+يرجى تأكيد السعر والتوفر.
+
+شكراً لاختياركم China Parts Syria`;
+
+window.open(
+"https://wa.me/963934585082?text="+encodeURIComponent(msg),
+"_blank"
+);
 });
 </script>
+>
 </body>
 
 <style>
