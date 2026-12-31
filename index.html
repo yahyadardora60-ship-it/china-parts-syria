@@ -1,324 +1,191 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>China Parts Syria | قطع الصين سوريا</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial;background:#f3f6fa;color:#17283b;line-height:1.8}
-header{background:#10243b;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:bold;color:#f5bd50}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{padding:55px 7%;background:linear-gradient(130deg,#10243b,#1769aa);color:white}
-.hero h1{font-size:34px;line-height:1.5}
-.hero p{color:#e0eaf4}
-.btn{display:inline-block;background:#f5bd50;color:#17283b;padding:12px 20px;border:0;border-radius:8px;text-decoration:none;font-weight:bold;cursor:pointer}
-main{max-width:1100px;margin:auto;padding:25px 5%}
-h2{color:#1769aa}
-.search,.request{background:white;padding:20px;border-radius:13px;margin:20px 0}
-input,select,textarea{width:100%;padding:13px;margin:6px 0;border:1px solid #d5dfe9;border-radius:8px;font:inherit}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.card{background:white;border:1px solid #e1e7ee;padding:18px;border-radius:12px}
-.card h3{margin:5px 0;color:#1769aa}
-.card p{font-size:14px;color:#667487}
-.tag{color:#98620a;background:#fff2d6;padding:5px 9px;border-radius:6px;font-size:12px}
-button{font:inherit}
-.notice{background:#fff6e5;padding:14px;border-radius:9px;color:#79571d;margin:20px 0}
-footer{background:#10243b;color:white;text-align:center;padding:25px;margin-top:35px}
-@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:27px}}
-@media(max-width:420px){.grid{grid-template-columns:1fr}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1d33">
+  <meta name="description" content="China Parts Syria - نساعدك في تأمين قطع غيار السيارات الصينية في سوريا حسب الطلب.">
+  <title>China Parts Syria | قطع الصين سوريا</title>
+  <style>
+    :root{--navy:#0b1d33;--blue:#1263a5;--gold:#f2b84b;--ink:#17283b;--muted:#66778a;--bg:#f4f7fb;--white:#fff;--line:#e4eaf1;--green:#159b61}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+    a{color:inherit}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #06142630}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;font-size:21px;color:var(--gold);text-decoration:none;letter-spacing:.2px}
+    nav{display:flex;gap:22px;align-items:center}
+    nav a{text-decoration:none;font-size:14px;color:#e8eef6}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:10px;padding:12px 19px;font-weight:800;cursor:pointer}
+    .nav-cta,.btn-gold{background:var(--gold);color:var(--navy)}
+    .hero{background:linear-gradient(115deg,#091a2eeb,#104f83df),url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1800') center/cover;color:#fff;padding:82px 0 76px}
+    .hero-content{max-width:720px}
+    .eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff35;padding:5px 12px;border-radius:30px;color:#ffdc94;font-size:13px;margin-bottom:12px}
+    h1{font-size:clamp(30px,5vw,48px);line-height:1.35;margin:0 0 14px}
+    .hero p{font-size:18px;color:#e1ebf5;max-width:650px;margin:0 0 25px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn-outline{border:1px solid #ffffff80;color:#fff;background:#ffffff12}
+    .trust-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:#e4edf7;font-size:13px}
+    .trust-row span:before{content:"✓";color:var(--gold);font-weight:bold;margin-left:7px}
+    section{padding:58px 0}
+    .section-head{text-align:center;margin:0 auto 28px;max-width:680px}
+    .section-head h2{font-size:27px;color:var(--navy);margin:0 0 6px}
+    .section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .brand-card,.part-card,.step,.request-card{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 25px #0b1d3308}
+    .brand-card{padding:22px;text-align:center;transition:.2s}
+    .brand-card:hover,.part-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0b1d3312}
+    .brand-mark{width:52px;height:52px;margin:0 auto 10px;border-radius:14px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:19px;font-weight:900}
+    .brand-card h3,.part-card h3{margin:3px 0;color:var(--navy)}
+    .brand-card p,.part-card p{margin:0;color:var(--muted);font-size:13px}
+    .parts{background:#fff}
+    .part-card{overflow:hidden;transition:.2s}
+    .part-card img{width:100%;height:155px;object-fit:cover;display:block;background:#e9eef4}
+    .part-body{padding:15px}
+    .part-body a{display:inline-block;color:var(--blue);font-weight:800;font-size:13px;text-decoration:none;margin-top:8px}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step{padding:22px}
+    .step-no{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff2d6;color:#80570c;font-weight:900}
+    .step h3{margin:10px 0 4px;color:var(--navy)}
+    .step p{margin:0;color:var(--muted);font-size:14px}
+    .notice{margin-top:22px;padding:15px 18px;border-radius:12px;background:#fff7e7;color:#75541a;border:1px solid #f5e4bd;font-size:14px}
+    .request-section{background:linear-gradient(180deg,#edf4fa,#f4f7fb)}
+    .request-card{max-width:760px;margin:auto;padding:26px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    label{display:block;font-size:13px;font-weight:700;color:#35485d;margin-bottom:4px}
+    input,select,textarea{width:100%;padding:13px;border:1px solid #d8e1eb;border-radius:9px;background:#fff;font:inherit;font-size:14px;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1263a51a}
+    .field{margin-bottom:12px}
+    .full{grid-column:1/-1}
+    .submit{width:100%;background:var(--green);color:#fff;font-size:16px;margin-top:5px}
+    .form-note{text-align:center;color:var(--muted);font-size:12px;margin:10px 0 0}
+    footer{background:var(--navy);color:#e6edf5;padding:30px 0;text-align:center}
+    footer strong{color:var(--gold);font-size:20px}
+    footer p{margin:4px 0;color:#c5d1df;font-size:13px}
+    .whatsapp-float{position:fixed;left:18px;bottom:18px;z-index:20;background:var(--green);color:#fff;text-decoration:none;padding:12px 17px;border-radius:30px;font-weight:800;box-shadow:0 8px 22px #0003}
+    @media(max-width:760px){.nav{padding:12px 0;flex-wrap:wrap}.brand{font-size:18px}nav{order:3;width:100%;justify-content:center;gap:16px}.nav-cta{padding:9px 12px;font-size:13px}.hero{padding:62px 0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.how-grid{grid-template-columns:1fr}.part-card img{height:130px}}
+    @media(max-width:480px){nav{gap:11px}nav a{font-size:12px}.grid{gap:10px}.brand-card{padding:15px 8px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.request-card{padding:18px}.hero p{font-size:16px}}
+  </style>
 </head>
 <body>
-
 <header>
-<div class="logo">China Parts Syria</div>
-<nav>
-<a href="#brands">السيارات</a>
-<a href="#parts">الأقسام</a>
-<a href="#request">اطلب قطعة</a>
-</nav>
+  <div class="wrap nav">
+    <a class="brand" href="#">CHINA PARTS SYRIA</a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#brands">ماركات السيارات</a>
+      <a href="#parts">أقسام القطع</a>
+      <a href="#how">كيف نعمل؟</a>
+      <a href="#request">اطلب قطعة</a>
+    </nav>
+    <a class="nav-cta" href="#request">اطلب الآن</a>
+  </div>
 </header>
 
 <section class="hero">
-<h1>كل قطع سيارتك الصينية من مكان واحد</h1>
-<p>نساعدك في تأمين قطع الغيار من الموردين حسب طلبك</p>
-<a class="btn" href="#request">اطلب قطعتك الآن</a>
+  <div class="wrap hero-content">
+    <span class="eyebrow">متخصصون بقطع السيارات الصينية في سوريا</span>
+    <h1>قطعتك الصينية…<br>منساعدك تلاقيها</h1>
+    <p>عم تدور على قطعة لسيارتك الصينية؟ أرسل تفاصيل السيارة والقطعة المطلوبة، ونحن نبحث عنها لدى الموردين ونتواصل معك بالسعر والتوفر.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#request">اطلب قطعتك الآن</a>
+      <a class="btn btn-outline" href="https://wa.me/963934585082">تواصل عبر واتساب</a>
+    </div>
+    <div class="trust-row"><span>الطلب حسب الحاجة</span><span>تأكيد السعر قبل الشراء</span><span>متابعة عبر واتساب</span></div>
+  </div>
 </section>
 
-<main>
-<h2 id="brands">اختر ماركة سيارتك</h2>
-<div class="grid">
-<div class="card"><h3>BYD</h3><p>قطع غيار سيارات BYD</p></div>
-<div class="card"><h3>CHERY</h3><p>قطع غيار سيارات شيري</p></div>
-<div class="card"><h3>GEELY</h3><p>قطع غيار سيارات جيلي</p></div>
-<div class="card"><h3>MG</h3><p>قطع غيار سيارات MG</p></div>
-<div class="card"><h3>HAVAL</h3><p>قطع غيار سيارات هافال</p></div>
-<div class="card"><h3>CHANGAN</h3><p>قطع غيار سيارات شانجان</p></div>
-</div>
+<section id="brands">
+  <div class="wrap">
+    <div class="section-head"><h2>ماركات السيارات التي نخدمها</h2><p>اختر ماركة سيارتك واطلب القطعة التي تحتاجها</p></div>
+    <div class="grid">
+      <div class="brand-card"><div class="brand-mark">BYD</div><h3>BYD</h3><p>قطع غيار سيارات بي واي دي</p></div>
+      <div class="brand-card"><div class="brand-mark">CH</div><h3>CHERY</h3><p>قطع غيار سيارات شيري</p></div>
+      <div class="brand-card"><div class="brand-mark">GE</div><h3>GEELY</h3><p>قطع غيار سيارات جيلي</p></div>
+      <div class="brand-card"><div class="brand-mark">MG</div><h3>MG</h3><p>قطع غيار سيارات إم جي</p></div>
+      <div class="brand-card"><div class="brand-mark">HV</div><h3>HAVAL</h3><p>قطع غيار سيارات هافال</p></div>
+      <div class="brand-card"><div class="brand-mark">CH</div><h3>CHANGAN</h3><p>قطع غيار سيارات شانجان</p></div>
+    </div>
+  </div>
+</section>
 
-<h2 id="parts">أقسام قطع الغيار</h2>
-<div class="grid">
-<div class="card"><h3>المحركات</h3><p>المحرك وملحقاته</p></div>
-<div class="card"><h3>الهيكل والواجهات</h3><p>الصدامات والأضواء والواجهات</p></div>
-<div class="card"><h3>الكهرباء والحساسات</h3><p>الحساسات والقطع الكهربائية</p></div>
-<div class="card"><h3>الفرامل والتعليق</h3><p>الفرامل والمساعدات والمقصات</p></div>
-<div class="card"><h3>القطع الداخلية</h3><p>الديكورات والمقاعد والمفاتيح</p></div>
-<div class="card"><h3>الفلاتر والصيانة</h3><p>الفلاتر وقطع الصيانة</p></div>
-</div>
+<section class="parts" id="parts">
+  <div class="wrap">
+    <div class="section-head"><h2>أقسام قطع الغيار</h2><p>أرسل طلبك حتى لو لم تجد القطعة ضمن الصور</p></div>
+    <div class="grid">
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="قطع محركات"><div class="part-body"><h3>قطع المحركات</h3><p>المحرك وملحقاته</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="فلاتر وصيانة"><div class="part-body"><h3>الفلاتر والصيانة</h3><p>فلاتر الزيت والهواء وقطع الصيانة</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?w=800" alt="أنظمة الفرامل"><div class="part-body"><h3>أنظمة الفرامل</h3><p>فحمات وأقراص ومكونات الفرامل</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e669276c" alt="مصابيح السيارات"><div class="part-body"><h3>المصابيح والإنارة</h3><p>مصابيح أمامية وخلفية</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="قطع هيكل السيارة"><div class="part-body"><h3>قطع الهيكل</h3><p>صدامات وواجهات وقطع خارجية</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+      <article class="part-card"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="قطع التعليق"><div class="part-body"><h3>التعليق والكهرباء</h3><p>مساعدات وحساسات وقطع كهربائية</p><a href="#request">اطلب هذا القسم ←</a></div></article>
+    </div>
+  </div>
+</section>
 
-<div class="notice">
-<strong>كيف نعمل؟</strong><br>
-نستقبل طلبك ثم نبحث عن القطعة لدى الموردين ونتأكد من التوفر والسعر قبل إرسال عرض السعر إليك. لا يوجد سعر ثابت قبل التأكيد.
-</div>
+<section id="how">
+  <div class="wrap">
+    <div class="section-head"><h2>كيف نعمل؟</h2><p>خطوات بسيطة وواضحة من الطلب حتى تأكيد القطعة</p></div>
+    <div class="how-grid">
+      <div class="step"><div class="step-no">1</div><h3>أرسل تفاصيل سيارتك</h3><p>الماركة والموديل وسنة الصنع واسم القطعة أو رقمها إن وجد.</p></div>
+      <div class="step"><div class="step-no">2</div><h3>نبحث لدى الموردين</h3><p>نتحقق من الخيارات المتاحة والسعر ومدة التأمين قدر الإمكان.</p></div>
+      <div class="step"><div class="step-no">3</div><h3>نرسل لك عرض السعر</h3><p>لا يتم تثبيت أي طلب قبل موافقتك على السعر والتفاصيل.</p></div>
+    </div>
+    <div class="notice"><strong>ملاحظة مهمة:</strong> نعمل بنظام التأمين حسب الطلب ولا نعرض أسعاراً ثابتة قبل التحقق من توفر القطعة لدى الموردين. يتم تنسيق التوصيل والمدة حسب الاتفاق.</div>
+  </div>
+</section>
 
-<h2 id="request">اطلب قطعة الغيار الخاصة بك</h2>
-<p>أرسل تفاصيل سيارتك والقطعة المطلوبة وسنتواصل معك عبر واتساب.</p>
-
-<form class="request" id="orderForm">
-<input id="customer" placeholder="اسمك" required>
-<input id="phone" placeholder="رقم هاتفك">
-<select id="brand" required>
-<option value="">اختر ماركة السيارة</option>
-<option>BYD</option>
-<option>CHERY</option>
-<option>GEELY</option>
-<option>MG</option>
-<option>HAVAL</option>
-<option>CHANGAN</option>
-<option>أخرى</option>
-</select>
-<input id="model" placeholder="موديل السيارة" required>
-<input id="year" placeholder="سنة الصنع">
-<input id="part" placeholder="اسم القطعة المطلوبة" required>
-<input id="number" placeholder="رقم القطعة إن وجد">
-<textarea id="details" rows="4" placeholder="تفاصيل إضافية أو رابط صورة القطعة"></textarea>
-<button class="btn" type="submit">إرسال طلب القطعة عبر واتساب</button>
-</form>
-</main>
+<section class="request-section" id="request">
+  <div class="wrap">
+    <div class="section-head"><h2>اطلب قطعة الغيار الآن</h2><p>املأ البيانات التالية وسيفتح واتساب برسالة جاهزة لإرسال طلبك</p></div>
+    <form class="request-card" id="orderForm">
+      <div class="form-grid">
+        <div class="field"><label for="customer">الاسم *</label><input id="customer" autocomplete="name" placeholder="اسمك" required></div>
+        <div class="field"><label for="phone">رقم هاتفك</label><input id="phone" inputmode="tel" placeholder="رقم للتواصل"></div>
+        <div class="field"><label for="brandSelect">ماركة السيارة *</label><select id="brandSelect" required><option value="">اختر الماركة</option><option>BYD</option><option>CHERY</option><option>GEELY</option><option>MG</option><option>HAVAL</option><option>CHANGAN</option><option>أخرى</option></select></div>
+        <div class="field"><label for="model">موديل السيارة *</label><input id="model" placeholder="مثال: Song Plus" required></div>
+        <div class="field"><label for="year">سنة الصنع</label><input id="year" inputmode="numeric" placeholder="مثال: 2022"></div>
+        <div class="field"><label for="part">اسم القطعة المطلوبة *</label><input id="part" placeholder="ما القطعة التي تحتاجها؟" required></div>
+        <div class="field full"><label for="number">رقم القطعة إن وجد</label><input id="number" placeholder="رقم القطعة أو كودها"></div>
+        <div class="field full"><label for="details">تفاصيل إضافية</label><textarea id="details" rows="3" placeholder="يمكنك كتابة تفاصيل إضافية أو الإشارة إلى أنك سترسل صورة القطعة"></textarea></div>
+      </div>
+      <button class="btn submit" type="submit">إرسال الطلب عبر واتساب</button>
+      <p class="form-note">السعر والتوفر عند الاستفسار — لن يتم تأكيد الطلب قبل موافقتك.</p>
+    </form>
+  </div>
+</section>
 
 <footer>
-<strong>China Parts Syria</strong><br>
-قطع غيار السيارات الصينية في سوريا<br>
-واتساب الطلبات: 0934585082
+  <div class="wrap">
+    <strong>China Parts Syria</strong>
+    <p>قطع غيار السيارات الصينية في سوريا — التأمين حسب الطلب</p>
+    <p>واتساب الطلبات: 0934585082</p>
+    <p>© China Parts Syria</p>
+  </div>
 </footer>
-
+<a class="whatsapp-float" href="https://wa.me/963934585082" aria-label="تواصل عبر واتساب">واتساب</a>
 
 <script>
-document.getElementById("orderForm").addEventListener("submit",function(e){
-e.preventDefault();
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const get = id => document.getElementById(id).value.trim();
+  const msg = `طلب قطعة غيار جديد - China Parts Syria
 
-const v=id=>document.getElementById(id).value.trim();
+الاسم: ${get("customer")}
+رقم الهاتف: ${get("phone") || "غير محدد"}
+الماركة: ${get("brandSelect")}
+الموديل: ${get("model")}
+سنة الصنع: ${get("year") || "غير محددة"}
+القطعة المطلوبة: ${get("part")}
+رقم القطعة: ${get("number") || "غير متوفر"}
+تفاصيل إضافية: ${get("details") || "لا يوجد"}
 
-const orderNumber="CPS-"+Date.now().toString().slice(-8);
-
-const orderDate=new Date().toLocaleString("ar-SY");
-
-const msg=`طلب قطعة غيار جديد - China Parts Syria
-
-رقم الطلب: ${orderNumber}
-تاريخ الطلب: ${orderDate}
-
-الاسم: ${v("customer")}
-هاتف العميل: ${v("phone")}
-الماركة: ${v("brand")}
-الموديل: ${v("model")}
-سنة الصنع: ${v("year")}
-القطعة: ${v("part")}
-رقم القطعة: ${v("number")}
-تفاصيل إضافية: ${v("details")}
-
-يرجى تأكيد السعر والتوفر.
-
-شكراً لاختياركم China Parts Syria`;
-
-window.open(
-"https://wa.me/963934585082?text="+encodeURIComponent(msg),
-"_blank"
-);
+يرجى التحقق من التوفر والسعر ومدة التأمين.
+شكراً لكم`;
+  window.open("https://wa.me/963934585082?text=" + encodeURIComponent(msg), "_blank", "noopener");
 });
 </script>
->
 </body>
-
-<style>
-.car-gallery {
-  padding: 25px 15px;
-  background: #f3f6fa;
-  text-align: center;
-  direction: rtl;
-}
-.car-gallery h2 {
-  color: #172b4d;
-  margin-bottom: 8px;
-}
-.car-gallery p {
-  color: #667085;
-  margin-bottom: 22px;
-}
-.car-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-  max-width: 1000px;
-  margin: auto;
-}
-.car-card {
-  background: white;
-  border-radius: 14px;
-  overflow: hidden;
-  box-shadow: 0 3px 12px #00000012;
-}
-.car-card img {
-  width: 100%;
-  height: 145px;
-  object-fit: cover;
-  display: block;
-}
-.car-card h3 {
-  color: #172b4d;
-  padding: 12px 5px;
-  margin: 0;
-  font-size: 17px;
-}
-@media(min-width:650px) {
-  .car-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-</style>
-
-<section class="car-gallery">
-  <h2>قطع غيار جميع السيارات الصينية</h2>
-  <p>نوفر القطع حسب الطلب وبأفضل الخيارات المتاحة</p>
-
-  <div class="car-grid">
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=700" alt="سيارة BYD">
-      <h3>BYD</h3>
-    </div>
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=700" alt="سيارة Chery">
-      <h3>CHERY</h3>
-    </div>
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700" alt="سيارة Geely">
-      <h3>GEELY</h3>
-    </div>
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700" alt="سيارة MG">
-      <h3>MG</h3>
-    </div>
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=700" alt="سيارة Haval">
-      <h3>HAVAL</h3>
-    </div>
-
-    <div class="car-card">
-      <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=700" alt="سيارة Changan">
-      <h3>CHANGAN</h3>
-    </div>
-
-  </div>
-</section>
-
-<style>
-.parts-section {
-  direction: rtl;
-  padding: 30px 15px;
-  background: #fff;
-  text-align: center;
-}
-.parts-section h2 {
-  color: #172b4d;
-  margin-bottom: 10px;
-}
-.parts-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 14px;
-  max-width: 1000px;
-  margin: 22px auto;
-}
-.part-card {
-  background: #f5f7fa;
-  border-radius: 14px;
-  overflow: hidden;
-  padding-bottom: 14px;
-}
-.part-card img {
-  width: 100%;
-  height: 140px;
-  object-fit: cover;
-}
-.part-card h3 {
-  color: #172b4d;
-  margin: 12px 5px;
-}
-.part-card a {
-  display: inline-block;
-  background: #159b58;
-  color: white;
-  padding: 10px 15px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 14px;
-}
-@media(min-width:650px) {
-  .parts-grid {grid-template-columns:repeat(3,1fr);}
-}
-</style>
-
-<section class="parts-section">
-  <h2>أقسام قطع الغيار</h2>
-  <p>اطلب قطعتك وسنبحث عنها لدى الموردين</p>
-
-  <div class="parts-grid">
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700" alt="قطع محركات">
-      <h3>قطع المحركات</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20قطع%20المحركات">اطلب عبر واتساب</a>
-    </div>
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700" alt="فرامل">
-      <h3>أنظمة الفرامل</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20قطع%20الفرامل">اطلب عبر واتساب</a>
-    </div>
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700" alt="فلاتر">
-      <h3>الفلاتر</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20الفلاتر">اطلب عبر واتساب</a>
-    </div>
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700" alt="مصابيح">
-      <h3>المصابيح</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20المصابيح">اطلب عبر واتساب</a>
-    </div>
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700" alt="قطع هيكل">
-      <h3>قطع الهيكل</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20قطع%20الهيكل">اطلب عبر واتساب</a>
-    </div>
-
-    <div class="part-card">
-      <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700" alt="نظام التعليق">
-      <h3>قطع التعليق</h3>
-      <a href="https://wa.me/963934585082?text=أريد%20الاستفسار%20عن%20قطع%20التعليق">اطلب عبر واتساب</a>
-    </div>
-
-  </div>
-</section>
-
 </html>
